@@ -1,0 +1,38 @@
+An essential goal of OntoRail is to facilitate the establishment of relations between concepts in the aggregated ontology in order to foster digital continuity between models. To serve that need, the following functionalities are supported:
+* create a relation between two concepts,
+* search / filter existing relations,
+* edit / delete an existing relation.
+
+
+== Relation types ==
+
+Currently the following relations are available:
+ ontorail:hasSource, skos:relatedMatch, skos:closeMatch, skos:exactMatch, skos:narrowMatch, skos:broadMatch, owl:equivalentClass, owl:inverseOf, rdfs:seeAlso, rdfs:subClassOf
+
+== Establish a relation ==
+OntoRail enables the establishment of relations between two concepts present in the aggregated ontology through a predicate chosen amongst a controlled vocabulary. This functionality calls on three individual windows to function:
+* the main page of the OntoRail web application
+* two [[Browse#Hierarchical view (Tree Browser)|Tree Browser windows]], i.e. one window per concept.
+
+The relations creation workflow is as follows:
+# selection of the concepts to be related in their respective sources through the Tree Browser
+# selection of the predicate to apply to the proposed relation
+# addition (optional) of a comment
+# selection of the status of the proposed relation
+# addition of the relation into OntoRail
+Please note that adding relations is restricted to logged-in users to allow traceability.
+
+[[File:OntoRail-Relate_CreateRelations01.png|1024px|Addition of a relation: selection of the concepts to be related (step 1)]]
+[[File:OntoRail-Relate_CreateRelations02.png|1024px|Addition of a relation: selection of the relation predicate (step 2)]]
+[[File:OntoRail-Relate_CreateRelations03.png|1024px|Addition of a relation: additional information on the relation and saving it (steps 3-5)]]
+
+== Search / filter relations ==
+
+Existing relations can be searched / filtered (for example to identify whether a given concept has already been ''studied'' before) and the search can be restricted to a subset of the source models for convenience.
+
+[[File:OntoRail-Relate_FilterRelations.png|1024px|Filter relations created in OntoRail]]
+
+== Edit / delete relations ==
+
+An existing relation can be edited, for example to re-qualify the relation (i.e. the predicate) or to change its status (for example from ''Under Review'' to ''Accepted'').
+[[File:OntoRail-Relate_EditRelations.png|1024px|Edit a relation created in OntoRail]]
