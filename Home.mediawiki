@@ -25,18 +25,6 @@ For users willing to use the OntoRail knowledge engine '''to establish relations
 #Get familiar with the [[Relate|functionalities of relations management]] of OntoRail.
 
 
-[[File:OntoRail-Main_Page_overview.png|1024px|Home page of the OntoRail web application]]
+[[https://github.com/UICrail/OntoRailAppUserWiki/blob/main/images/OntoRail-Main_Page_overview.png|1024px|Home page of the OntoRail web application]]
 
 
-
----
-'''MediaWiki help'''
-
-* [https://www.mediawiki.org/wiki/MediaWiki MediaWiki home page]
-* [https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:Configuration_settings Configuration settings]
-* [https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:FAQ MediaWiki FAQ]
-* [https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki annoucements]
-* [https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:Combating_spam Learn how to fight spam in your Wiki]
-
----
-* [https://www.mediawiki.org/wiki/Help:Images Formatting images in MediaWiki]
