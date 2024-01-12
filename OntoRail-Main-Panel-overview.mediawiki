@@ -3,7 +3,7 @@ The interface of the main page of the OntoRail web application is divided in thr
 # a panel displaying the available source ontologies
 # a panel dedicated to creating and editing relations between concepts
 
-[[File:OntoRail-Main_Panel_modules_overview.png|1024px|OntoRail Main Panel overview]]
+[[https://github.com/UICrail/OntoRailAppUserWiki/blob/main/images/OntoRail-Main_Panel_modules_overview.png|1024px|OntoRail Main Panel overview]]
 
 == Menu Bar ==
 
@@ -16,7 +16,7 @@ For unlogged users, the Menu Bar offers access to the following functionalities:
 * [[Export#SPARQL endpoint|SPARQL endpoint]]
 * User Login (some functionalities are limited to logged-in users)
 
-[[File:OntoRail-Main_Panel_menu_bar-v2.png|1024px|OntoRail Main Panel menu bar (unlogged)]]
+[[https://github.com/UICrail/OntoRailAppUserWiki/blob/main/images/OntoRail-Main_Panel_menu_bar-v2.png|1024px|OntoRail Main Panel menu bar (unlogged)]]
 
 For logged-in users, the Menu Bar offers access to the following functionalities:
 * User's Manual (this Wiki)
@@ -29,13 +29,13 @@ For logged-in users, the Menu Bar offers access to the following functionalities
 * Setting [[Preferences|preferences]]
 * User Log-off
 
-[[File:OntoRail-Main_Panel_menu_bar_loggedin-v2.png|1024px|OntoRail Main Panel menu bar (logged-in)]]
+[[https://github.com/UICrail/OntoRailAppUserWiki/blob/main/images/OntoRail-Main_Panel_menu_bar_loggedin-v2.png|1024px|OntoRail Main Panel menu bar (logged-in)]]
 
 == Source ontologies panel ==
 
 The Source ontologies panel provides an overview of all sources visible to the user as well as access to a [[Browse#Global Search|global search]] across ontologies.
 
-[[File:OntoRail-Main_Panel_sources.png|1024px|OntoRail Main Panel sources]]
+[[https://github.com/UICrail/OntoRailAppUserWiki/blob/main/images/OntoRail-Main_Panel_sources.png|1024px|OntoRail Main Panel sources]]
 
 For each source, a details panel provides:
 * a link to the official documentation of the source
@@ -45,7 +45,7 @@ For each source, a details panel provides:
 * an access to the Tree Browser widget to visualize the source in a hierarchical tree browser
 * an access to the Graph View widget to visualize the source as a connected graph
 
-[[File:OntoRail-Main_Panel_source_details.png|1024px|OntoRail Main Panel source details]]
+[[https://github.com/UICrail/OntoRailAppUserWiki/blob/main/images/OntoRail-Main_Panel_source_details.png|1024px|OntoRail Main Panel source details]]
 
 For further details on the functionalities offered by the OntoRail web application for browsing one or more sources, see [[Browse]].
 
@@ -57,6 +57,6 @@ The Relations panel offers functionalities for:
 * the deletion
 of the links created with the OntoRail tool.
 
-[[File:OntoRail-Main_Panel_relations.png|1024px|OntoRail Main Panel relations]]
+[[https://github.com/UICrail/OntoRailAppUserWiki/blob/main/images/OntoRail-Main_Panel_relations.png|1024px|OntoRail Main Panel relations]]
 
 For further details on the usage of the relations panel, see [[Relate]].
