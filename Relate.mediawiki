@@ -22,17 +22,17 @@ The relations creation workflow is as follows:
 # addition of the relation into OntoRail
 Please note that adding relations is restricted to logged-in users to allow traceability.
 
-[[File:OntoRail-Relate_CreateRelations01.png|1024px|Addition of a relation: selection of the concepts to be related (step 1)]]
-[[File:OntoRail-Relate_CreateRelations02.png|1024px|Addition of a relation: selection of the relation predicate (step 2)]]
-[[File:OntoRail-Relate_CreateRelations03.png|1024px|Addition of a relation: additional information on the relation and saving it (steps 3-5)]]
+[[https://github.com/UICrail/OntoRailAppUserWiki/blob/main/images/OntoRail-Relate_CreateRelations01.png|1024px|Addition of a relation: selection of the concepts to be related (step 1)]]
+[[https://github.com/UICrail/OntoRailAppUserWiki/blob/main/images/OntoRail-Relate_CreateRelations02.png|1024px|Addition of a relation: selection of the relation predicate (step 2)]]
+[[https://github.com/UICrail/OntoRailAppUserWiki/blob/main/images/OntoRail-Relate_CreateRelations03.png|1024px|Addition of a relation: additional information on the relation and saving it (steps 3-5)]]
 
 == Search / filter relations ==
 
 Existing relations can be searched / filtered (for example to identify whether a given concept has already been ''studied'' before) and the search can be restricted to a subset of the source models for convenience.
 
-[[File:OntoRail-Relate_FilterRelations.png|1024px|Filter relations created in OntoRail]]
+[[https://github.com/UICrail/OntoRailAppUserWiki/blob/main/images/OntoRail-Relate_FilterRelations.png|1024px|Filter relations created in OntoRail]]
 
 == Edit / delete relations ==
 
 An existing relation can be edited, for example to re-qualify the relation (i.e. the predicate) or to change its status (for example from ''Under Review'' to ''Accepted'').
-[[File:OntoRail-Relate_EditRelations.png|1024px|Edit a relation created in OntoRail]]
+[[https://github.com/UICrail/OntoRailAppUserWiki/blob/main/images/OntoRail-Relate_EditRelations.png|1024px|Edit a relation created in OntoRail]]
