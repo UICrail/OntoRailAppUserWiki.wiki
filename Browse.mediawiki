@@ -12,7 +12,7 @@ Once invoked, the Global Search widget allows to:
 
 The results are displayed below, ordered by ontology. The search results are hyperlinked so that they may be consulted in the [[#Hierarchical view (Tree Browser)|Tree Browser]].
 
-[[File:OntoRail-Search_GlobalSearch_GlobalSearchWindow.png|1024px|OntoRail Global Search window]]
+[[https://github.com/UICrail/OntoRailAppUserWiki/blob/main/images/OntoRail-Search_GlobalSearch_GlobalSearchWindow.png|1024px|OntoRail Global Search window]]
 
 == Hierarchical view (Tree Browser) ==
 
